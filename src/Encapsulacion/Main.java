@@ -11,6 +11,8 @@ public class Main {
         ejercicio6();
         ejercicio7();
         ejercicio8();
+        ejercicio9();
+        ejercicio10();
      
     }
 
@@ -171,6 +173,38 @@ public class Main {
 
         System.out.println("\nContacto 2:");
         c2.mostrarContacto();
+
+        System.out.println();
+    }
+    
+    public static void ejercicio9() {
+
+        System.out.println("Ejercicio 9 Juego con Puntaje Máximo");
+
+        JuegoPuntajeMaximo j1 = new JuegoPuntajeMaximo("Carlos", 50);
+
+        j1.actualizarPuntaje(80);  
+        j1.actualizarPuntaje(60);  
+        j1.actualizarPuntaje(-10);
+
+        System.out.println("\nDatos del jugador:");
+        j1.mostrar();
+
+        System.out.println();
+    }
+    
+    public static void ejercicio10() {
+
+        System.out.println("Ejercicio 10 Factura con Total");
+
+        FacturaconTotal f1 = new FacturaconTotal(1, "Laptop", 2, 3500);
+        FacturaconTotal f2 = new FacturaconTotal(2, "Mouse", -5, -100);
+
+        System.out.println("\nFactura 1:");
+        f1.mostrarFactura();
+
+        System.out.println("\nFactura 2:");
+        f2.mostrarFactura();
 
         System.out.println();
     }
